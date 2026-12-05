@@ -1,0 +1,21 @@
+# Deep learning
+torch>=2.3
+torchvision>=0.18
+albumentations
+pycocotools>=2.0.0
+
+# Données & imagerie médicale
+numpy
+pandas
+pydicom
+opencv-python
+scikit-learn
+
+# Visualisation & utilitaires
+matplotlib
+seaborn
+tqdm
+psutil
+
+# Notebook d'exploration (EDA.ipynb)
+jupyter

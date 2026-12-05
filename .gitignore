@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv*/
+.venv/
+env/
+
+# Données Kaggle (non redistribuables : à télécharger depuis la page du challenge)
+data/
+
+# Poids du modèle (315 Mo, au-delà de la limite de 100 Mo de GitHub)
+models/
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
